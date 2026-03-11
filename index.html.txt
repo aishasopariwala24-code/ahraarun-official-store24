@@ -1,0 +1,312 @@
+<!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>حياءنا شعارنا | Modesty Is My Identity</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --teal: #2f8f8b;
+      --dark: #1f2d2b;
+      --light: #f7f9f9;
+      --accent: #c9a24d;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: var(--light);
+      color: var(--dark);
+      line-height: 1.6;
+    }
+    header {
+      background: white;
+      padding: 1.2rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+    }
+    .logo {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.4rem;
+      color: var(--teal);
+      font-weight: 600;
+    }
+    nav a {
+      margin-left: 1.2rem;
+      text-decoration: none;
+      color: var(--dark);
+      font-size: 0.9rem;
+    }
+    .hero {
+      padding: 4rem 2rem;
+      text-align: center;
+      background: linear-gradient(135deg,#e6f3f2,#ffffff,#dff2f1);
+    }
+    .hero h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: 2.2rem;
+      color: var(--teal);
+      margin-bottom: 1rem;
+    }
+    .hero p {
+      max-width: 600px;
+      margin: auto;
+      font-size: 1rem;
+    }
+    .section {
+      padding: 3rem 2rem;
+      max-width: 1100px;
+      margin: auto;
+    }
+    .products {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1.5rem;
+    }
+    .product {
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+      background: white;
+      border-radius: 10px;
+      padding: 1rem;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+      text-align: center;
+    }
+    .product:hover{transform:translateY(-6px);box-shadow:0 10px 24px rgba(0,0,0,0.12);} 
+    .product img {
+      transition: transform 0.35s ease;
+    }
+    .product img:hover{transform:scale(1.08);} 
+    .product img {
+      width: 100%;
+      border-radius: 8px;
+      margin-bottom: 0.8rem;
+    }
+    footer {
+      background: var(--dark);
+      color: white;
+      text-align: center;
+      padding: 1.5rem;
+      font-size: 0.85rem;
+    }
+    @media (max-width: 600px) {
+      nav { display: none; }
+    }
+  .size-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-top:6px;}
+.size-grid button{padding:6px;border:1px solid var(--teal);background:white;border-radius:6px;cursor:pointer;font-size:0.8rem;}
+.size-grid button.active{background:var(--teal);color:white;}
+.price{font-weight:600;margin:6px 0;}
+.old-price{color:#888;text-decoration:line-through;font-size:0.85rem;margin-right:6px;}
+.offer-price{color:#1f2d2b;font-weight:600;}
+.badge{display:inline-block;background:var(--accent);color:white;font-size:0.7rem;padding:3px 8px;border-radius:12px;margin-bottom:6px;}
+.stock{animation:pulse 1.6s infinite;}
+@keyframes pulse{0%{opacity:1;}50%{opacity:0.6;}100%{opacity:1;}}
+.stock{color:#b02a2a;font-size:0.8rem;margin-top:6px;}
+.modal{position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,0.5);display:none;align-items:center;justify-content:center;}
+.modal-content{background:white;padding:20px;border-radius:12px;max-width:300px;text-align:center;}
+.close{cursor:pointer;color:var(--teal);margin-top:10px;display:inline-block;}
+.gold-divider{width:80px;height:3px;background:linear-gradient(90deg,#c9a24d,#f0d58a,#c9a24d);margin:14px auto;border-radius:2px;}
+</style>
+</head>
+<body><header>
+  <div class="logo" style="display:flex;align-items:center;gap:10px;">
+    <img src="brand-logo.png" alt="Hayana Logo" style="height:45px;">
+    <span>حياءنا شعارنا</span>
+  </div>
+  <nav>
+    <a href="#">Home</a>
+    <a href="#">Shop</a>
+    <a href="#">About</a>
+    <a href="#">Contact</a>
+    <a href="#" onclick="toggleLang()" style="color:var(--teal);font-weight:500;">AR | EN</a>
+  </nav>
+</header><script>
+let lang = 'en';
+function toggleLang(){
+  lang = lang === 'en' ? 'ar' : 'en';
+  document.body.dir = lang === 'ar' ? 'rtl' : 'ltr';
+  document.querySelector('.hero h1').innerText = lang === 'ar' ? 'الحياء هويتنا' : 'Modesty Is My Identity';
+  document.querySelector('.hero p').innerText = lang === 'ar' ? 'أزياء محتشمة أنيقة تعكس الثقة والهوية والجمال.' : 'Elegant, minimal, and timeless modest fashion designed for confidence, grace, and faith.';
+}
+</script><section class="hero">
+  <div style="margin-bottom:18px;font-family:'Playfair Display',serif;font-size:1.6rem;color:var(--teal);letter-spacing:1px;">
+  حياءنا شعارنا
+  </div>
+  <img src="brand-label.jpg" alt="Brand Label" style="max-width:320px;width:100%;margin-bottom:20px;border-radius:12px;box-shadow:0 6px 18px rgba(0,0,0,0.08);">
+  <h1>Modesty Is My Identity</h1>
+  <p>Elegant, minimal, and timeless modest fashion designed for confidence, grace, and faith.</p>
+</section><section class="section" style="text-align:center;background:#ffffff;border-radius:14px;margin-top:20px;">
+  <h2 style="font-family:'Playfair Display', serif;margin-bottom:10px;">Founders Launch Collection</h2>
+  <p style="max-width:700px;margin:auto;font-size:0.95rem;color:#444;">
+  A special first release from <strong>حياءنا شعارنا</strong>. Created with the belief that modesty should be elegant, accessible, and beautiful for every family. These introductory prices are part of our mission to make modest fashion available to all.
+  </p>
+  <p style="margin-top:10px;color:var(--teal);font-weight:500;">Limited Founders Offer</p>
+</section><section class="section">
+  <h2 style="margin-bottom:1.5rem; font-family:'Playfair Display', serif;">Our Collection</h2>
+  <div class="products">
+    <div class="product">
+      <img src="pink-elegance.jpg" alt="Pink Modest Girls Dress" />
+      <span class="badge">Launch Offer</span>
+      <p><strong>Pink Elegance Set</strong></p>
+      <p class="price"><span class="old-price">₹1299</span><span class="offer-price">₹600</span></p><div class="sizes">
+    <p style="margin:8px 0 4px;font-size:0.85rem;">Select Size:</p>
+    <div class="size-grid">
+      <button onclick="selectSize(this,0)">22</button>
+      <button onclick="selectSize(this,0)">24</button>
+      <button onclick="selectSize(this,0)">26</button>
+      <button onclick="selectSize(this,0)">28</button>
+      <button onclick="selectSize(this,0)">30</button>
+      <button onclick="selectSize(this,0)">32</button>
+    </div>
+  </div>
+
+  <p class="stock">Only 3 left in stock</p>
+  <p style="font-size:0.8rem;color:var(--teal);cursor:pointer;" onclick="openGuide()">Size Guide</p>
+  
+  <a href="https://wa.me/919372942504" style="color:var(--teal); text-decoration:none; display:block; margin-top:10px;">Buy on WhatsApp</a>
+</div>
+<div class="product">
+  <img src="pink-elegance.jpg" alt="Pink Modest Girls Dress" />
+  <span class="badge">Launch Offer</span>
+  <p><strong>Pink Elegance Set</strong></p>
+  <p class="price"><span class="old-price">₹1299</span><span class="offer-price">₹600</span></p>
+  
+  <div class="sizes">
+    <p style="margin:8px 0 4px;font-size:0.85rem;">Select Size:</p>
+    <div class="size-grid">
+      <button onclick="selectSize(this,0)">22</button>
+      <button onclick="selectSize(this,0)">24</button>
+      <button onclick="selectSize(this,0)">26</button>
+      <button onclick="selectSize(this,0)">28</button>
+      <button onclick="selectSize(this,0)">30</button>
+      <button onclick="selectSize(this,0)">32</button>
+    </div>
+  </div>
+
+  <p class="stock">Only 3 left in stock</p>
+  <p style="font-size:0.8rem;color:var(--teal);cursor:pointer;" onclick="openGuide()">Size Guide</p>
+  
+  <a href="https://wa.me/919372942504" style="color:var(--teal); text-decoration:none; display:block; margin-top:10px;">Buy on WhatsApp</a>
+</div>
+<div class="product">
+  <img src="pink-elegance.jpg" alt="Pink Modest Girls Dress" />
+  <span class="badge">Launch Offer</span>
+  <p><strong>Pink Elegance Set</strong></p>
+  <p class="price"><span class="old-price">₹1299</span><span class="offer-price">₹600</span></p>
+  
+  <div class="sizes">
+    <p style="margin:8px 0 4px;font-size:0.85rem;">Select Size:</p>
+    <div class="size-grid">
+      <button onclick="selectSize(this,0)">22</button>
+      <button onclick="selectSize(this,0)">24</button>
+      <button onclick="selectSize(this,0)">26</button>
+      <button onclick="selectSize(this,0)">28</button>
+      <button onclick="selectSize(this,0)">30</button>
+      <button onclick="selectSize(this,0)">32</button>
+    </div>
+  </div>
+
+  <p class="stock">Only 3 left in stock</p>
+  <p style="font-size:0.8rem;color:var(--teal);cursor:pointer;" onclick="openGuide()">Size Guide</p>
+  
+  <a href="https://wa.me/919372942504" style="color:var(--teal); text-decoration:none; display:block; margin-top:10px;">Buy on WhatsApp</a>
+</div>
+
+  </div>
+</section><section class="section" style="text-align:center;background:#ffffff;border-radius:14px;">
+<h2 style="font-family:'Playfair Display',serif;">Why Modesty</h2>
+<div class="gold-divider"></div>
+<p style="max-width:720px;margin:auto;color:#444;">
+Modesty is not restriction — it is dignity, confidence, and quiet strength. At <strong>حياءنا شعارنا</strong> we believe clothing should reflect identity and values without sacrificing elegance or beauty. Our mission is to make modest fashion accessible so that every girl can feel confident, graceful, and proud of who she is.
+</p>
+</section><section class="section" style="text-align:center;background:#e6f3f2;border-radius:14px;">
+<h2 style="font-family:'Playfair Display',serif;">A Message From The Founder</h2>
+<div class="gold-divider"></div>
+<p style="max-width:720px;margin:auto;color:#333;">
+This brand was not created only to sell clothing. It was created as a small step toward restoring dignity in the way we dress and present ourselves. If our designs reach your home, we hope they bring confidence, comfort, and pride in modesty.
+</p>
+</section><section class="section" style="background:#ffffff;border-radius:14px;">
+  <h2 style="margin-bottom:1rem; font-family:'Playfair Display', serif;">About Us</h2>
+  <p>
+    <strong>حياءنا شعارنا</strong> is a modest fashion brand built on elegance, identity, and confidence.
+    We believe modesty is not a limitation — it is a statement of strength, grace, and self-respect.
+    Each piece is thoughtfully designed to be timeless, comfortable, and beautiful for every stage of life.
+  </p>
+</section><section class="section" style="background:#e6f3f2;border-radius:14px;">
+  <h2 style="margin-bottom:1rem; font-family:'Playfair Display', serif;">Contact Us</h2>
+  <p style="margin-bottom:0.8rem;">We would love to hear from you. Reach out to us for orders, queries, or collaborations.</p>
+  <p><strong>WhatsApp:</strong> +91 93729 42504</p>
+  <p><strong>Email:</strong> hello@hayanastore.com</p>
+  <p><strong>Instagram:</strong> @hayanastore</p>
+</section><section class="section" style="background:#ffffff;border-radius:14px;">
+  <h2 style="margin-bottom:1rem; font-family:'Playfair Display', serif;">Policies</h2>
+  <p><strong>Privacy Policy</strong><br>
+  We respect your privacy. Any personal information shared with us is used only to process orders and communicate with you. We do not share your data with third parties.</p>
+  <p style="margin-top:0.8rem;"><strong>Return & Exchange Policy</strong><br>
+  Returns or exchanges are accepted only for damaged or incorrect items, reported within 48 hours of delivery. Items must be unused and in original condition.</p>
+</section><section class="section" style="background:#ffffff;border-radius:14px;text-align:center;">
+<h2 style="font-family:'Playfair Display',serif;margin-bottom:10px;">Instagram</h2>
+<p style="margin-bottom:20px;color:#555;">See our latest modest fashion pieces.</p>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:10px;">
+<img src="pink-elegance.jpg" style="width:100%;border-radius:10px;">
+<img src="pink-elegance.jpg" style="width:100%;border-radius:10px;">
+<img src="pink-elegance.jpg" style="width:100%;border-radius:10px;">
+<img src="pink-elegance.jpg" style="width:100%;border-radius:10px;">
+</div>
+<p style="margin-top:12px;color:var(--teal);">@hayanastore</p>
+</section><footer>
+  © 2026 حياءنا شعارنا — Modesty Is My Identity
+</footer><a href="https://wa.me/919372942504" class="whatsapp" target="_blank">WhatsApp Us</a>
+
+<style>
+.whatsapp{
+ position:fixed;bottom:20px;right:20px;
+ background:#25D366;color:#fff;
+ padding:12px 18px;border-radius:30px;
+ text-decoration:none;font-size:0.9rem;
+ box-shadow:0 4px 12px rgba(0,0,0,0.2);
+}
+</style><script>
+function selectSize(btn,productIndex){
+  const grid = btn.parentElement;
+  const buttons = grid.querySelectorAll('button');
+  buttons.forEach(b=>b.classList.remove('active'));
+  btn.classList.add('active');
+
+  const product = btn.closest('.product');
+  const priceEl = product.querySelector('.price');
+  const size = btn.innerText.trim();
+
+  let price = 0;
+
+  if(size === '22' || size === '24'){
+    price = 600;
+  } else if(size === '26' || size === '28'){
+    price = 750;
+  } else if(size === '30' || size === '32'){
+    price = 900;
+  }
+
+  const oldPriceEl = priceEl.querySelector('.old-price');
+  const offerEl = priceEl.querySelector('.offer-price');
+
+  let original = 1299;
+  if(size === '26' || size === '28') original = 1499;
+  if(size === '30' || size === '32') original = 1699;
+
+  oldPriceEl.innerText = '₹' + original;
+  offerEl.innerText = '₹' + price;
+
+  const wa = product.querySelector('a[href*="wa.me"]');
+  const message = encodeURIComponent('Assalamualaikum, I want to order the Pink Elegance Set. Size: ' + size + '. Offer price: ₹' + price);
+  wa.href = 'https://wa.me/919372942504?text=' + message;
+}
+
+  priceEl.innerText = '₹' + price;
+
+  const wa = product.querySelector('a[href*="wa.me"]');
+  const message = encodeURIComponent('Assalamualaikum, I want to order the Pink Elegance Set. Size: ' + size);
+  wa.href = 'https://wa.me/919372942504?text=' + message;
+}
+</script></body>
+</html>1
